@@ -54,6 +54,12 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tela_Extrato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tela_Extrato.Designer.cs">
+      <DependentUpon>Tela_Extrato.cs</DependentUpon>
+    </Compile>
     <Compile Include="Tela_Inicial.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -78,6 +84,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Tela_Extrato.resx">
+      <DependentUpon>Tela_Extrato.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Tela_Inicial.resx">
       <DependentUpon>Tela_Inicial.cs</DependentUpon>
     </EmbeddedResource>
