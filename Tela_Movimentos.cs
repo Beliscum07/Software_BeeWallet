@@ -16,5 +16,10 @@ namespace Software_BeeWallet
         {
             InitializeComponent();
         }
+
+        private void Tela_Movimentos_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

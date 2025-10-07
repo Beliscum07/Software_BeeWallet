@@ -47,6 +47,7 @@
             this.Controls.Add(this.panel1);
             this.Name = "Tela_Movimentos";
             this.Text = "Tela_Movimentos";
+            this.Load += new System.EventHandler(this.Tela_Movimentos_Load);
             this.ResumeLayout(false);
 
         }
