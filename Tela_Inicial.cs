@@ -21,5 +21,15 @@ namespace Software_BeeWallet
         {
 
         }
+
+        private void label10_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Tela_Inicial_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

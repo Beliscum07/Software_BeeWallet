@@ -129,7 +129,7 @@
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(24, 23);
             this.button4.TabIndex = 2;
-            this.button4.Text = "button4";
+            this.button4.Text = ">";
             this.button4.UseVisualStyleBackColor = true;
             // 
             // button5
@@ -138,7 +138,7 @@
             this.button5.Name = "button5";
             this.button5.Size = new System.Drawing.Size(24, 23);
             this.button5.TabIndex = 3;
-            this.button5.Text = "button5";
+            this.button5.Text = "<";
             this.button5.UseVisualStyleBackColor = true;
             // 
             // panel3

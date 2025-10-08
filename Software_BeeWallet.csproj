@@ -54,6 +54,18 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tela_Cartão.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tela_Cartão.Designer.cs">
+      <DependentUpon>Tela_Cartão.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tela_ContasRegistradas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tela_ContasRegistradas.Designer.cs">
+      <DependentUpon>Tela_ContasRegistradas.cs</DependentUpon>
+    </Compile>
     <Compile Include="Tela_Extrato.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -66,11 +78,23 @@
     <Compile Include="Tela_Inicial.Designer.cs">
       <DependentUpon>Tela_Inicial.cs</DependentUpon>
     </Compile>
+    <Compile Include="Tela_Metas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tela_Metas.Designer.cs">
+      <DependentUpon>Tela_Metas.cs</DependentUpon>
+    </Compile>
     <Compile Include="Tela_Movimentos.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Tela_Movimentos.Designer.cs">
       <DependentUpon>Tela_Movimentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tela_Prototipos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tela_Prototipos.Designer.cs">
+      <DependentUpon>Tela_Prototipos.cs</DependentUpon>
     </Compile>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
@@ -84,14 +108,26 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Tela_Cartão.resx">
+      <DependentUpon>Tela_Cartão.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tela_ContasRegistradas.resx">
+      <DependentUpon>Tela_ContasRegistradas.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Tela_Extrato.resx">
       <DependentUpon>Tela_Extrato.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Tela_Inicial.resx">
       <DependentUpon>Tela_Inicial.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Tela_Metas.resx">
+      <DependentUpon>Tela_Metas.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Tela_Movimentos.resx">
       <DependentUpon>Tela_Movimentos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tela_Prototipos.resx">
+      <DependentUpon>Tela_Prototipos.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
