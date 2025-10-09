@@ -30,42 +30,42 @@
         {
             this.panel1 = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button6 = new System.Windows.Forms.Button();
-            this.button7 = new System.Windows.Forms.Button();
-            this.button8 = new System.Windows.Forms.Button();
-            this.button9 = new System.Windows.Forms.Button();
-            this.button10 = new System.Windows.Forms.Button();
-            this.button11 = new System.Windows.Forms.Button();
-            this.button12 = new System.Windows.Forms.Button();
-            this.button13 = new System.Windows.Forms.Button();
-            this.button14 = new System.Windows.Forms.Button();
-            this.button15 = new System.Windows.Forms.Button();
-            this.button16 = new System.Windows.Forms.Button();
-            this.button17 = new System.Windows.Forms.Button();
-            this.button18 = new System.Windows.Forms.Button();
-            this.button19 = new System.Windows.Forms.Button();
-            this.button20 = new System.Windows.Forms.Button();
-            this.button21 = new System.Windows.Forms.Button();
-            this.button22 = new System.Windows.Forms.Button();
-            this.button23 = new System.Windows.Forms.Button();
-            this.button24 = new System.Windows.Forms.Button();
-            this.button25 = new System.Windows.Forms.Button();
-            this.button26 = new System.Windows.Forms.Button();
-            this.button27 = new System.Windows.Forms.Button();
-            this.button28 = new System.Windows.Forms.Button();
-            this.button29 = new System.Windows.Forms.Button();
-            this.button30 = new System.Windows.Forms.Button();
-            this.button31 = new System.Windows.Forms.Button();
-            this.button32 = new System.Windows.Forms.Button();
-            this.button33 = new System.Windows.Forms.Button();
-            this.button34 = new System.Windows.Forms.Button();
-            this.button35 = new System.Windows.Forms.Button();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.btnRadiano = new System.Windows.Forms.Button();
+            this.btnGrau = new System.Windows.Forms.Button();
+            this.btnFatorial = new System.Windows.Forms.Button();
+            this.btnParenteseFechado = new System.Windows.Forms.Button();
+            this.btnParenteseAberto = new System.Windows.Forms.Button();
+            this.btnPorcentagem = new System.Windows.Forms.Button();
+            this.btnLimpar = new System.Windows.Forms.Button();
+            this.btnInv = new System.Windows.Forms.Button();
+            this.btnSeno = new System.Windows.Forms.Button();
+            this.btnLogaritmoNatural = new System.Windows.Forms.Button();
+            this.btnSete = new System.Windows.Forms.Button();
+            this.btnOito = new System.Windows.Forms.Button();
+            this.btnNove = new System.Windows.Forms.Button();
+            this.btnDivisao = new System.Windows.Forms.Button();
+            this.btnPi = new System.Windows.Forms.Button();
+            this.btnLogaritmo = new System.Windows.Forms.Button();
+            this.btnCosseno = new System.Windows.Forms.Button();
+            this.btnQuatro = new System.Windows.Forms.Button();
+            this.btnCinco = new System.Windows.Forms.Button();
+            this.btnSeis = new System.Windows.Forms.Button();
+            this.btnMultiplicacao = new System.Windows.Forms.Button();
+            this.btnEuler = new System.Windows.Forms.Button();
+            this.btnTangente = new System.Windows.Forms.Button();
+            this.btnRaiz = new System.Windows.Forms.Button();
+            this.btnUm = new System.Windows.Forms.Button();
+            this.btnDois = new System.Windows.Forms.Button();
+            this.btnTrês = new System.Windows.Forms.Button();
+            this.BtnSubtracao = new System.Windows.Forms.Button();
+            this.btnEXP = new System.Windows.Forms.Button();
+            this.btnPotenciacao = new System.Windows.Forms.Button();
+            this.btnAns = new System.Windows.Forms.Button();
+            this.btnZero = new System.Windows.Forms.Button();
+            this.btnIgual = new System.Windows.Forms.Button();
+            this.btnPonto = new System.Windows.Forms.Button();
+            this.btnAdicao = new System.Windows.Forms.Button();
+            this.txtResultado = new System.Windows.Forms.TextBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.label9 = new System.Windows.Forms.Label();
             this.button36 = new System.Windows.Forms.Button();
@@ -96,340 +96,340 @@
             this.label1.TabIndex = 0;
             this.label1.Text = "Calculadora";
             // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(41, 175);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(80, 40);
-            this.button1.TabIndex = 2;
-            this.button1.Text = "Rad ";
-            this.button1.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(122, 175);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(80, 40);
-            this.button2.TabIndex = 3;
-            this.button2.Text = "Deg";
-            this.button2.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            this.button3.Location = new System.Drawing.Point(203, 175);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(80, 40);
-            this.button3.TabIndex = 4;
-            this.button3.Text = "x!";
-            this.button3.UseVisualStyleBackColor = true;
-            // 
-            // button5
-            // 
-            this.button5.Location = new System.Drawing.Point(365, 175);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(80, 40);
-            this.button5.TabIndex = 6;
-            this.button5.Text = ")";
-            this.button5.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            this.button4.Location = new System.Drawing.Point(284, 175);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(80, 40);
-            this.button4.TabIndex = 7;
-            this.button4.Text = "(";
-            this.button4.UseVisualStyleBackColor = true;
-            // 
-            // button6
-            // 
-            this.button6.Location = new System.Drawing.Point(445, 175);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(80, 40);
-            this.button6.TabIndex = 8;
-            this.button6.Text = "%";
-            this.button6.UseVisualStyleBackColor = true;
-            // 
-            // button7
-            // 
-            this.button7.Location = new System.Drawing.Point(526, 175);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(80, 40);
-            this.button7.TabIndex = 9;
-            this.button7.Text = "AC";
-            this.button7.UseVisualStyleBackColor = true;
-            // 
-            // button8
-            // 
-            this.button8.Location = new System.Drawing.Point(41, 221);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(80, 40);
-            this.button8.TabIndex = 10;
-            this.button8.Text = "Inv";
-            this.button8.UseVisualStyleBackColor = true;
-            // 
-            // button9
-            // 
-            this.button9.Location = new System.Drawing.Point(122, 221);
-            this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(80, 40);
-            this.button9.TabIndex = 11;
-            this.button9.Text = "sin";
-            this.button9.UseVisualStyleBackColor = true;
-            // 
-            // button10
-            // 
-            this.button10.Location = new System.Drawing.Point(203, 221);
-            this.button10.Name = "button10";
-            this.button10.Size = new System.Drawing.Size(80, 40);
-            this.button10.TabIndex = 12;
-            this.button10.Text = "In";
-            this.button10.UseVisualStyleBackColor = true;
-            // 
-            // button11
-            // 
-            this.button11.BackColor = System.Drawing.SystemColors.Control;
-            this.button11.Location = new System.Drawing.Point(284, 221);
-            this.button11.Name = "button11";
-            this.button11.Size = new System.Drawing.Size(80, 40);
-            this.button11.TabIndex = 13;
-            this.button11.Text = "7";
-            this.button11.UseVisualStyleBackColor = false;
-            // 
-            // button12
-            // 
-            this.button12.BackColor = System.Drawing.SystemColors.Control;
-            this.button12.Location = new System.Drawing.Point(365, 221);
-            this.button12.Name = "button12";
-            this.button12.Size = new System.Drawing.Size(80, 40);
-            this.button12.TabIndex = 14;
-            this.button12.Text = "8";
-            this.button12.UseVisualStyleBackColor = false;
-            // 
-            // button13
-            // 
-            this.button13.BackColor = System.Drawing.SystemColors.Control;
-            this.button13.Location = new System.Drawing.Point(445, 221);
-            this.button13.Name = "button13";
-            this.button13.Size = new System.Drawing.Size(80, 40);
-            this.button13.TabIndex = 15;
-            this.button13.Text = "9";
-            this.button13.UseVisualStyleBackColor = false;
-            // 
-            // button14
-            // 
-            this.button14.Location = new System.Drawing.Point(526, 221);
-            this.button14.Name = "button14";
-            this.button14.Size = new System.Drawing.Size(80, 40);
-            this.button14.TabIndex = 16;
-            this.button14.Text = "÷";
-            this.button14.UseVisualStyleBackColor = true;
-            // 
-            // button15
-            // 
-            this.button15.Location = new System.Drawing.Point(41, 267);
-            this.button15.Name = "button15";
-            this.button15.Size = new System.Drawing.Size(80, 40);
-            this.button15.TabIndex = 17;
-            this.button15.Text = "π";
-            this.button15.UseVisualStyleBackColor = true;
-            // 
-            // button16
-            // 
-            this.button16.Location = new System.Drawing.Point(203, 267);
-            this.button16.Name = "button16";
-            this.button16.Size = new System.Drawing.Size(80, 40);
-            this.button16.TabIndex = 18;
-            this.button16.Text = "log";
-            this.button16.UseVisualStyleBackColor = true;
-            // 
-            // button17
-            // 
-            this.button17.Location = new System.Drawing.Point(122, 267);
-            this.button17.Name = "button17";
-            this.button17.Size = new System.Drawing.Size(80, 40);
-            this.button17.TabIndex = 19;
-            this.button17.Text = "cos";
-            this.button17.UseVisualStyleBackColor = true;
-            // 
-            // button18
-            // 
-            this.button18.BackColor = System.Drawing.SystemColors.Control;
-            this.button18.Location = new System.Drawing.Point(284, 267);
-            this.button18.Name = "button18";
-            this.button18.Size = new System.Drawing.Size(80, 40);
-            this.button18.TabIndex = 20;
-            this.button18.Text = "4";
-            this.button18.UseVisualStyleBackColor = false;
-            // 
-            // button19
-            // 
-            this.button19.BackColor = System.Drawing.SystemColors.Control;
-            this.button19.Location = new System.Drawing.Point(365, 267);
-            this.button19.Name = "button19";
-            this.button19.Size = new System.Drawing.Size(80, 40);
-            this.button19.TabIndex = 21;
-            this.button19.Text = "5";
-            this.button19.UseVisualStyleBackColor = false;
-            // 
-            // button20
-            // 
-            this.button20.BackColor = System.Drawing.SystemColors.Control;
-            this.button20.Location = new System.Drawing.Point(445, 267);
-            this.button20.Name = "button20";
-            this.button20.Size = new System.Drawing.Size(80, 40);
-            this.button20.TabIndex = 22;
-            this.button20.Text = "6";
-            this.button20.UseVisualStyleBackColor = false;
-            // 
-            // button21
-            // 
-            this.button21.Location = new System.Drawing.Point(526, 267);
-            this.button21.Name = "button21";
-            this.button21.Size = new System.Drawing.Size(80, 40);
-            this.button21.TabIndex = 23;
-            this.button21.Text = "X";
-            this.button21.UseVisualStyleBackColor = true;
-            // 
-            // button22
-            // 
-            this.button22.Location = new System.Drawing.Point(41, 313);
-            this.button22.Name = "button22";
-            this.button22.Size = new System.Drawing.Size(80, 40);
-            this.button22.TabIndex = 24;
-            this.button22.Text = "e";
-            this.button22.UseVisualStyleBackColor = true;
-            // 
-            // button23
-            // 
-            this.button23.Location = new System.Drawing.Point(122, 313);
-            this.button23.Name = "button23";
-            this.button23.Size = new System.Drawing.Size(80, 40);
-            this.button23.TabIndex = 25;
-            this.button23.Text = "tan";
-            this.button23.UseVisualStyleBackColor = true;
-            // 
-            // button24
-            // 
-            this.button24.Location = new System.Drawing.Point(203, 313);
-            this.button24.Name = "button24";
-            this.button24.Size = new System.Drawing.Size(80, 40);
-            this.button24.TabIndex = 26;
-            this.button24.Text = "√";
-            this.button24.UseVisualStyleBackColor = true;
-            // 
-            // button25
-            // 
-            this.button25.BackColor = System.Drawing.SystemColors.Control;
-            this.button25.Location = new System.Drawing.Point(284, 313);
-            this.button25.Name = "button25";
-            this.button25.Size = new System.Drawing.Size(80, 40);
-            this.button25.TabIndex = 27;
-            this.button25.Text = "1";
-            this.button25.UseVisualStyleBackColor = false;
-            // 
-            // button26
-            // 
-            this.button26.BackColor = System.Drawing.SystemColors.Control;
-            this.button26.Location = new System.Drawing.Point(365, 313);
-            this.button26.Name = "button26";
-            this.button26.Size = new System.Drawing.Size(80, 40);
-            this.button26.TabIndex = 28;
-            this.button26.Text = "2";
-            this.button26.UseVisualStyleBackColor = false;
-            // 
-            // button27
-            // 
-            this.button27.BackColor = System.Drawing.SystemColors.Control;
-            this.button27.Location = new System.Drawing.Point(445, 313);
-            this.button27.Name = "button27";
-            this.button27.Size = new System.Drawing.Size(80, 40);
-            this.button27.TabIndex = 29;
-            this.button27.Text = "3";
-            this.button27.UseVisualStyleBackColor = false;
-            // 
-            // button28
-            // 
-            this.button28.Location = new System.Drawing.Point(526, 313);
-            this.button28.Name = "button28";
-            this.button28.Size = new System.Drawing.Size(80, 40);
-            this.button28.TabIndex = 30;
-            this.button28.Text = "-";
-            this.button28.UseVisualStyleBackColor = true;
-            // 
-            // button29
-            // 
-            this.button29.Location = new System.Drawing.Point(122, 359);
-            this.button29.Name = "button29";
-            this.button29.Size = new System.Drawing.Size(80, 40);
-            this.button29.TabIndex = 31;
-            this.button29.Text = "EXP";
-            this.button29.UseVisualStyleBackColor = true;
-            // 
-            // button30
-            // 
-            this.button30.Location = new System.Drawing.Point(203, 359);
-            this.button30.Name = "button30";
-            this.button30.Size = new System.Drawing.Size(80, 40);
-            this.button30.TabIndex = 32;
-            this.button30.Text = "^";
-            this.button30.UseVisualStyleBackColor = true;
-            // 
-            // button31
-            // 
-            this.button31.Location = new System.Drawing.Point(41, 359);
-            this.button31.Name = "button31";
-            this.button31.Size = new System.Drawing.Size(80, 40);
-            this.button31.TabIndex = 33;
-            this.button31.Text = "Ans";
-            this.button31.UseVisualStyleBackColor = true;
-            // 
-            // button32
-            // 
-            this.button32.BackColor = System.Drawing.SystemColors.Control;
-            this.button32.Location = new System.Drawing.Point(284, 359);
-            this.button32.Name = "button32";
-            this.button32.Size = new System.Drawing.Size(80, 40);
-            this.button32.TabIndex = 36;
-            this.button32.Text = "0";
-            this.button32.UseVisualStyleBackColor = false;
-            // 
-            // button33
-            // 
-            this.button33.BackColor = System.Drawing.SystemColors.Highlight;
-            this.button33.Location = new System.Drawing.Point(445, 359);
-            this.button33.Name = "button33";
-            this.button33.Size = new System.Drawing.Size(80, 40);
-            this.button33.TabIndex = 35;
-            this.button33.Text = "=";
-            this.button33.UseVisualStyleBackColor = false;
-            // 
-            // button34
-            // 
-            this.button34.BackColor = System.Drawing.SystemColors.Control;
-            this.button34.Location = new System.Drawing.Point(365, 359);
-            this.button34.Name = "button34";
-            this.button34.Size = new System.Drawing.Size(80, 40);
-            this.button34.TabIndex = 34;
-            this.button34.Text = ".";
-            this.button34.UseVisualStyleBackColor = false;
-            // 
-            // button35
-            // 
-            this.button35.Location = new System.Drawing.Point(526, 359);
-            this.button35.Name = "button35";
-            this.button35.Size = new System.Drawing.Size(80, 40);
-            this.button35.TabIndex = 39;
-            this.button35.Text = "+";
-            this.button35.UseVisualStyleBackColor = true;
-            // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(41, 99);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(565, 70);
-            this.textBox1.TabIndex = 40;
+            // btnRadiano
+            // 
+            this.btnRadiano.Location = new System.Drawing.Point(41, 175);
+            this.btnRadiano.Name = "btnRadiano";
+            this.btnRadiano.Size = new System.Drawing.Size(80, 40);
+            this.btnRadiano.TabIndex = 2;
+            this.btnRadiano.Text = "Rad ";
+            this.btnRadiano.UseVisualStyleBackColor = true;
+            // 
+            // btnGrau
+            // 
+            this.btnGrau.Location = new System.Drawing.Point(122, 175);
+            this.btnGrau.Name = "btnGrau";
+            this.btnGrau.Size = new System.Drawing.Size(80, 40);
+            this.btnGrau.TabIndex = 3;
+            this.btnGrau.Text = "Deg";
+            this.btnGrau.UseVisualStyleBackColor = true;
+            // 
+            // btnFatorial
+            // 
+            this.btnFatorial.Location = new System.Drawing.Point(203, 175);
+            this.btnFatorial.Name = "btnFatorial";
+            this.btnFatorial.Size = new System.Drawing.Size(80, 40);
+            this.btnFatorial.TabIndex = 4;
+            this.btnFatorial.Text = "x!";
+            this.btnFatorial.UseVisualStyleBackColor = true;
+            // 
+            // btnParenteseFechado
+            // 
+            this.btnParenteseFechado.Location = new System.Drawing.Point(365, 175);
+            this.btnParenteseFechado.Name = "btnParenteseFechado";
+            this.btnParenteseFechado.Size = new System.Drawing.Size(80, 40);
+            this.btnParenteseFechado.TabIndex = 6;
+            this.btnParenteseFechado.Text = ")";
+            this.btnParenteseFechado.UseVisualStyleBackColor = true;
+            // 
+            // btnParenteseAberto
+            // 
+            this.btnParenteseAberto.Location = new System.Drawing.Point(284, 175);
+            this.btnParenteseAberto.Name = "btnParenteseAberto";
+            this.btnParenteseAberto.Size = new System.Drawing.Size(80, 40);
+            this.btnParenteseAberto.TabIndex = 7;
+            this.btnParenteseAberto.Text = "(";
+            this.btnParenteseAberto.UseVisualStyleBackColor = true;
+            // 
+            // btnPorcentagem
+            // 
+            this.btnPorcentagem.Location = new System.Drawing.Point(445, 175);
+            this.btnPorcentagem.Name = "btnPorcentagem";
+            this.btnPorcentagem.Size = new System.Drawing.Size(80, 40);
+            this.btnPorcentagem.TabIndex = 8;
+            this.btnPorcentagem.Text = "%";
+            this.btnPorcentagem.UseVisualStyleBackColor = true;
+            // 
+            // btnLimpar
+            // 
+            this.btnLimpar.Location = new System.Drawing.Point(526, 175);
+            this.btnLimpar.Name = "btnLimpar";
+            this.btnLimpar.Size = new System.Drawing.Size(80, 40);
+            this.btnLimpar.TabIndex = 9;
+            this.btnLimpar.Text = "AC";
+            this.btnLimpar.UseVisualStyleBackColor = true;
+            // 
+            // btnInv
+            // 
+            this.btnInv.Location = new System.Drawing.Point(41, 221);
+            this.btnInv.Name = "btnInv";
+            this.btnInv.Size = new System.Drawing.Size(80, 40);
+            this.btnInv.TabIndex = 10;
+            this.btnInv.Text = "Inv";
+            this.btnInv.UseVisualStyleBackColor = true;
+            // 
+            // btnSeno
+            // 
+            this.btnSeno.Location = new System.Drawing.Point(122, 221);
+            this.btnSeno.Name = "btnSeno";
+            this.btnSeno.Size = new System.Drawing.Size(80, 40);
+            this.btnSeno.TabIndex = 11;
+            this.btnSeno.Text = "sin";
+            this.btnSeno.UseVisualStyleBackColor = true;
+            // 
+            // btnLogaritmoNatural
+            // 
+            this.btnLogaritmoNatural.Location = new System.Drawing.Point(203, 221);
+            this.btnLogaritmoNatural.Name = "btnLogaritmoNatural";
+            this.btnLogaritmoNatural.Size = new System.Drawing.Size(80, 40);
+            this.btnLogaritmoNatural.TabIndex = 12;
+            this.btnLogaritmoNatural.Text = "ln";
+            this.btnLogaritmoNatural.UseVisualStyleBackColor = true;
+            // 
+            // btnSete
+            // 
+            this.btnSete.BackColor = System.Drawing.SystemColors.Control;
+            this.btnSete.Location = new System.Drawing.Point(284, 221);
+            this.btnSete.Name = "btnSete";
+            this.btnSete.Size = new System.Drawing.Size(80, 40);
+            this.btnSete.TabIndex = 13;
+            this.btnSete.Text = "7";
+            this.btnSete.UseVisualStyleBackColor = false;
+            // 
+            // btnOito
+            // 
+            this.btnOito.BackColor = System.Drawing.SystemColors.Control;
+            this.btnOito.Location = new System.Drawing.Point(365, 221);
+            this.btnOito.Name = "btnOito";
+            this.btnOito.Size = new System.Drawing.Size(80, 40);
+            this.btnOito.TabIndex = 14;
+            this.btnOito.Text = "8";
+            this.btnOito.UseVisualStyleBackColor = false;
+            // 
+            // btnNove
+            // 
+            this.btnNove.BackColor = System.Drawing.SystemColors.Control;
+            this.btnNove.Location = new System.Drawing.Point(445, 221);
+            this.btnNove.Name = "btnNove";
+            this.btnNove.Size = new System.Drawing.Size(80, 40);
+            this.btnNove.TabIndex = 15;
+            this.btnNove.Text = "9";
+            this.btnNove.UseVisualStyleBackColor = false;
+            // 
+            // btnDivisao
+            // 
+            this.btnDivisao.Location = new System.Drawing.Point(526, 221);
+            this.btnDivisao.Name = "btnDivisao";
+            this.btnDivisao.Size = new System.Drawing.Size(80, 40);
+            this.btnDivisao.TabIndex = 16;
+            this.btnDivisao.Text = "÷";
+            this.btnDivisao.UseVisualStyleBackColor = true;
+            // 
+            // btnPi
+            // 
+            this.btnPi.Location = new System.Drawing.Point(41, 267);
+            this.btnPi.Name = "btnPi";
+            this.btnPi.Size = new System.Drawing.Size(80, 40);
+            this.btnPi.TabIndex = 17;
+            this.btnPi.Text = "π";
+            this.btnPi.UseVisualStyleBackColor = true;
+            // 
+            // btnLogaritmo
+            // 
+            this.btnLogaritmo.Location = new System.Drawing.Point(203, 267);
+            this.btnLogaritmo.Name = "btnLogaritmo";
+            this.btnLogaritmo.Size = new System.Drawing.Size(80, 40);
+            this.btnLogaritmo.TabIndex = 18;
+            this.btnLogaritmo.Text = "log";
+            this.btnLogaritmo.UseVisualStyleBackColor = true;
+            // 
+            // btnCosseno
+            // 
+            this.btnCosseno.Location = new System.Drawing.Point(122, 267);
+            this.btnCosseno.Name = "btnCosseno";
+            this.btnCosseno.Size = new System.Drawing.Size(80, 40);
+            this.btnCosseno.TabIndex = 19;
+            this.btnCosseno.Text = "cos";
+            this.btnCosseno.UseVisualStyleBackColor = true;
+            // 
+            // btnQuatro
+            // 
+            this.btnQuatro.BackColor = System.Drawing.SystemColors.Control;
+            this.btnQuatro.Location = new System.Drawing.Point(284, 267);
+            this.btnQuatro.Name = "btnQuatro";
+            this.btnQuatro.Size = new System.Drawing.Size(80, 40);
+            this.btnQuatro.TabIndex = 20;
+            this.btnQuatro.Text = "4";
+            this.btnQuatro.UseVisualStyleBackColor = false;
+            // 
+            // btnCinco
+            // 
+            this.btnCinco.BackColor = System.Drawing.SystemColors.Control;
+            this.btnCinco.Location = new System.Drawing.Point(365, 267);
+            this.btnCinco.Name = "btnCinco";
+            this.btnCinco.Size = new System.Drawing.Size(80, 40);
+            this.btnCinco.TabIndex = 21;
+            this.btnCinco.Text = "5";
+            this.btnCinco.UseVisualStyleBackColor = false;
+            // 
+            // btnSeis
+            // 
+            this.btnSeis.BackColor = System.Drawing.SystemColors.Control;
+            this.btnSeis.Location = new System.Drawing.Point(445, 267);
+            this.btnSeis.Name = "btnSeis";
+            this.btnSeis.Size = new System.Drawing.Size(80, 40);
+            this.btnSeis.TabIndex = 22;
+            this.btnSeis.Text = "6";
+            this.btnSeis.UseVisualStyleBackColor = false;
+            // 
+            // btnMultiplicacao
+            // 
+            this.btnMultiplicacao.Location = new System.Drawing.Point(526, 267);
+            this.btnMultiplicacao.Name = "btnMultiplicacao";
+            this.btnMultiplicacao.Size = new System.Drawing.Size(80, 40);
+            this.btnMultiplicacao.TabIndex = 23;
+            this.btnMultiplicacao.Text = "X";
+            this.btnMultiplicacao.UseVisualStyleBackColor = true;
+            // 
+            // btnEuler
+            // 
+            this.btnEuler.Location = new System.Drawing.Point(41, 313);
+            this.btnEuler.Name = "btnEuler";
+            this.btnEuler.Size = new System.Drawing.Size(80, 40);
+            this.btnEuler.TabIndex = 24;
+            this.btnEuler.Text = "e";
+            this.btnEuler.UseVisualStyleBackColor = true;
+            // 
+            // btnTangente
+            // 
+            this.btnTangente.Location = new System.Drawing.Point(122, 313);
+            this.btnTangente.Name = "btnTangente";
+            this.btnTangente.Size = new System.Drawing.Size(80, 40);
+            this.btnTangente.TabIndex = 25;
+            this.btnTangente.Text = "tan";
+            this.btnTangente.UseVisualStyleBackColor = true;
+            // 
+            // btnRaiz
+            // 
+            this.btnRaiz.Location = new System.Drawing.Point(203, 313);
+            this.btnRaiz.Name = "btnRaiz";
+            this.btnRaiz.Size = new System.Drawing.Size(80, 40);
+            this.btnRaiz.TabIndex = 26;
+            this.btnRaiz.Text = "√";
+            this.btnRaiz.UseVisualStyleBackColor = true;
+            // 
+            // btnUm
+            // 
+            this.btnUm.BackColor = System.Drawing.SystemColors.Control;
+            this.btnUm.Location = new System.Drawing.Point(284, 313);
+            this.btnUm.Name = "btnUm";
+            this.btnUm.Size = new System.Drawing.Size(80, 40);
+            this.btnUm.TabIndex = 27;
+            this.btnUm.Text = "1";
+            this.btnUm.UseVisualStyleBackColor = false;
+            // 
+            // btnDois
+            // 
+            this.btnDois.BackColor = System.Drawing.SystemColors.Control;
+            this.btnDois.Location = new System.Drawing.Point(365, 313);
+            this.btnDois.Name = "btnDois";
+            this.btnDois.Size = new System.Drawing.Size(80, 40);
+            this.btnDois.TabIndex = 28;
+            this.btnDois.Text = "2";
+            this.btnDois.UseVisualStyleBackColor = false;
+            // 
+            // btnTrês
+            // 
+            this.btnTrês.BackColor = System.Drawing.SystemColors.Control;
+            this.btnTrês.Location = new System.Drawing.Point(445, 313);
+            this.btnTrês.Name = "btnTrês";
+            this.btnTrês.Size = new System.Drawing.Size(80, 40);
+            this.btnTrês.TabIndex = 29;
+            this.btnTrês.Text = "3";
+            this.btnTrês.UseVisualStyleBackColor = false;
+            // 
+            // BtnSubtracao
+            // 
+            this.BtnSubtracao.Location = new System.Drawing.Point(526, 313);
+            this.BtnSubtracao.Name = "BtnSubtracao";
+            this.BtnSubtracao.Size = new System.Drawing.Size(80, 40);
+            this.BtnSubtracao.TabIndex = 30;
+            this.BtnSubtracao.Text = "-";
+            this.BtnSubtracao.UseVisualStyleBackColor = true;
+            // 
+            // btnEXP
+            // 
+            this.btnEXP.Location = new System.Drawing.Point(122, 359);
+            this.btnEXP.Name = "btnEXP";
+            this.btnEXP.Size = new System.Drawing.Size(80, 40);
+            this.btnEXP.TabIndex = 31;
+            this.btnEXP.Text = "EXP";
+            this.btnEXP.UseVisualStyleBackColor = true;
+            // 
+            // btnPotenciacao
+            // 
+            this.btnPotenciacao.Location = new System.Drawing.Point(203, 359);
+            this.btnPotenciacao.Name = "btnPotenciacao";
+            this.btnPotenciacao.Size = new System.Drawing.Size(80, 40);
+            this.btnPotenciacao.TabIndex = 32;
+            this.btnPotenciacao.Text = "^";
+            this.btnPotenciacao.UseVisualStyleBackColor = true;
+            // 
+            // btnAns
+            // 
+            this.btnAns.Location = new System.Drawing.Point(41, 359);
+            this.btnAns.Name = "btnAns";
+            this.btnAns.Size = new System.Drawing.Size(80, 40);
+            this.btnAns.TabIndex = 33;
+            this.btnAns.Text = "Ans";
+            this.btnAns.UseVisualStyleBackColor = true;
+            // 
+            // btnZero
+            // 
+            this.btnZero.BackColor = System.Drawing.SystemColors.Control;
+            this.btnZero.Location = new System.Drawing.Point(284, 359);
+            this.btnZero.Name = "btnZero";
+            this.btnZero.Size = new System.Drawing.Size(80, 40);
+            this.btnZero.TabIndex = 36;
+            this.btnZero.Text = "0";
+            this.btnZero.UseVisualStyleBackColor = false;
+            // 
+            // btnIgual
+            // 
+            this.btnIgual.BackColor = System.Drawing.SystemColors.Highlight;
+            this.btnIgual.Location = new System.Drawing.Point(445, 359);
+            this.btnIgual.Name = "btnIgual";
+            this.btnIgual.Size = new System.Drawing.Size(80, 40);
+            this.btnIgual.TabIndex = 35;
+            this.btnIgual.Text = "=";
+            this.btnIgual.UseVisualStyleBackColor = false;
+            // 
+            // btnPonto
+            // 
+            this.btnPonto.BackColor = System.Drawing.SystemColors.Control;
+            this.btnPonto.Location = new System.Drawing.Point(365, 359);
+            this.btnPonto.Name = "btnPonto";
+            this.btnPonto.Size = new System.Drawing.Size(80, 40);
+            this.btnPonto.TabIndex = 34;
+            this.btnPonto.Text = ".";
+            this.btnPonto.UseVisualStyleBackColor = false;
+            // 
+            // btnAdicao
+            // 
+            this.btnAdicao.Location = new System.Drawing.Point(526, 359);
+            this.btnAdicao.Name = "btnAdicao";
+            this.btnAdicao.Size = new System.Drawing.Size(80, 40);
+            this.btnAdicao.TabIndex = 39;
+            this.btnAdicao.Text = "+";
+            this.btnAdicao.UseVisualStyleBackColor = true;
+            // 
+            // txtResultado
+            // 
+            this.txtResultado.Location = new System.Drawing.Point(41, 99);
+            this.txtResultado.Multiline = true;
+            this.txtResultado.Name = "txtResultado";
+            this.txtResultado.Size = new System.Drawing.Size(565, 70);
+            this.txtResultado.TabIndex = 40;
             // 
             // groupBox1
             // 
@@ -463,55 +463,56 @@
             // 
             // button37
             // 
-            this.button37.Location = new System.Drawing.Point(624, 21);
+            this.button37.Location = new System.Drawing.Point(625, 21);
             this.button37.Margin = new System.Windows.Forms.Padding(2);
             this.button37.Name = "button37";
             this.button37.Size = new System.Drawing.Size(20, 19);
             this.button37.TabIndex = 41;
             this.button37.Text = "button37";
             this.button37.UseVisualStyleBackColor = true;
+            this.button37.Click += new System.EventHandler(this.button37_Click);
             // 
             // Tela_Calculadora
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.button35);
-            this.Controls.Add(this.button32);
-            this.Controls.Add(this.button33);
-            this.Controls.Add(this.button34);
-            this.Controls.Add(this.button31);
-            this.Controls.Add(this.button30);
-            this.Controls.Add(this.button29);
-            this.Controls.Add(this.button28);
-            this.Controls.Add(this.button27);
-            this.Controls.Add(this.button26);
-            this.Controls.Add(this.button25);
-            this.Controls.Add(this.button24);
-            this.Controls.Add(this.button23);
-            this.Controls.Add(this.button22);
-            this.Controls.Add(this.button21);
-            this.Controls.Add(this.button20);
-            this.Controls.Add(this.button19);
-            this.Controls.Add(this.button18);
-            this.Controls.Add(this.button17);
-            this.Controls.Add(this.button16);
-            this.Controls.Add(this.button15);
-            this.Controls.Add(this.button14);
-            this.Controls.Add(this.button13);
-            this.Controls.Add(this.button12);
-            this.Controls.Add(this.button11);
-            this.Controls.Add(this.button10);
-            this.Controls.Add(this.button9);
-            this.Controls.Add(this.button8);
-            this.Controls.Add(this.button7);
-            this.Controls.Add(this.button6);
-            this.Controls.Add(this.button4);
-            this.Controls.Add(this.button5);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.txtResultado);
+            this.Controls.Add(this.btnAdicao);
+            this.Controls.Add(this.btnZero);
+            this.Controls.Add(this.btnIgual);
+            this.Controls.Add(this.btnPonto);
+            this.Controls.Add(this.btnAns);
+            this.Controls.Add(this.btnPotenciacao);
+            this.Controls.Add(this.btnEXP);
+            this.Controls.Add(this.BtnSubtracao);
+            this.Controls.Add(this.btnTrês);
+            this.Controls.Add(this.btnDois);
+            this.Controls.Add(this.btnUm);
+            this.Controls.Add(this.btnRaiz);
+            this.Controls.Add(this.btnTangente);
+            this.Controls.Add(this.btnEuler);
+            this.Controls.Add(this.btnMultiplicacao);
+            this.Controls.Add(this.btnSeis);
+            this.Controls.Add(this.btnCinco);
+            this.Controls.Add(this.btnQuatro);
+            this.Controls.Add(this.btnCosseno);
+            this.Controls.Add(this.btnLogaritmo);
+            this.Controls.Add(this.btnPi);
+            this.Controls.Add(this.btnDivisao);
+            this.Controls.Add(this.btnNove);
+            this.Controls.Add(this.btnOito);
+            this.Controls.Add(this.btnSete);
+            this.Controls.Add(this.btnLogaritmoNatural);
+            this.Controls.Add(this.btnSeno);
+            this.Controls.Add(this.btnInv);
+            this.Controls.Add(this.btnLimpar);
+            this.Controls.Add(this.btnPorcentagem);
+            this.Controls.Add(this.btnParenteseAberto);
+            this.Controls.Add(this.btnParenteseFechado);
+            this.Controls.Add(this.btnFatorial);
+            this.Controls.Add(this.btnGrau);
+            this.Controls.Add(this.btnRadiano);
             this.Controls.Add(this.panel1);
             this.Name = "Tela_Calculadora";
             this.Text = "Tela_Calculadora";
@@ -526,42 +527,42 @@
         #endregion
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button9;
-        private System.Windows.Forms.Button button10;
-        private System.Windows.Forms.Button button11;
-        private System.Windows.Forms.Button button12;
-        private System.Windows.Forms.Button button13;
-        private System.Windows.Forms.Button button14;
-        private System.Windows.Forms.Button button15;
-        private System.Windows.Forms.Button button16;
-        private System.Windows.Forms.Button button17;
-        private System.Windows.Forms.Button button18;
-        private System.Windows.Forms.Button button19;
-        private System.Windows.Forms.Button button20;
-        private System.Windows.Forms.Button button21;
-        private System.Windows.Forms.Button button22;
-        private System.Windows.Forms.Button button23;
-        private System.Windows.Forms.Button button24;
-        private System.Windows.Forms.Button button25;
-        private System.Windows.Forms.Button button26;
-        private System.Windows.Forms.Button button27;
-        private System.Windows.Forms.Button button28;
-        private System.Windows.Forms.Button button29;
-        private System.Windows.Forms.Button button30;
-        private System.Windows.Forms.Button button31;
-        private System.Windows.Forms.Button button32;
-        private System.Windows.Forms.Button button33;
-        private System.Windows.Forms.Button button34;
-        private System.Windows.Forms.Button button35;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Button btnRadiano;
+        private System.Windows.Forms.Button btnGrau;
+        private System.Windows.Forms.Button btnFatorial;
+        private System.Windows.Forms.Button btnParenteseFechado;
+        private System.Windows.Forms.Button btnParenteseAberto;
+        private System.Windows.Forms.Button btnPorcentagem;
+        private System.Windows.Forms.Button btnLimpar;
+        private System.Windows.Forms.Button btnInv;
+        private System.Windows.Forms.Button btnSeno;
+        private System.Windows.Forms.Button btnLogaritmoNatural;
+        private System.Windows.Forms.Button btnSete;
+        private System.Windows.Forms.Button btnOito;
+        private System.Windows.Forms.Button btnNove;
+        private System.Windows.Forms.Button btnDivisao;
+        private System.Windows.Forms.Button btnPi;
+        private System.Windows.Forms.Button btnLogaritmo;
+        private System.Windows.Forms.Button btnCosseno;
+        private System.Windows.Forms.Button btnQuatro;
+        private System.Windows.Forms.Button btnCinco;
+        private System.Windows.Forms.Button btnSeis;
+        private System.Windows.Forms.Button btnMultiplicacao;
+        private System.Windows.Forms.Button btnEuler;
+        private System.Windows.Forms.Button btnTangente;
+        private System.Windows.Forms.Button btnRaiz;
+        private System.Windows.Forms.Button btnUm;
+        private System.Windows.Forms.Button btnDois;
+        private System.Windows.Forms.Button btnTrês;
+        private System.Windows.Forms.Button BtnSubtracao;
+        private System.Windows.Forms.Button btnEXP;
+        private System.Windows.Forms.Button btnPotenciacao;
+        private System.Windows.Forms.Button btnAns;
+        private System.Windows.Forms.Button btnZero;
+        private System.Windows.Forms.Button btnIgual;
+        private System.Windows.Forms.Button btnPonto;
+        private System.Windows.Forms.Button btnAdicao;
+        private System.Windows.Forms.TextBox txtResultado;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Button button36;

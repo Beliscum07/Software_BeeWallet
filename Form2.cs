@@ -21,5 +21,10 @@ namespace Software_BeeWallet
         {
 
         }
+
+        private void button37_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
