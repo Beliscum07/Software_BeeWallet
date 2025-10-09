@@ -10,11 +10,16 @@ using System.Windows.Forms;
 
 namespace Software_BeeWallet
 {
-    public partial class Form2 : Form
+    public partial class Tela_Calculadora : Form
     {
-        public Form2()
+        public Tela_Calculadora()
         {
             InitializeComponent();
+        }
+
+        private void Form2_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
